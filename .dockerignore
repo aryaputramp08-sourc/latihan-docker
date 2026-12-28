@@ -1,0 +1,10 @@
+
+.env
+.env.*
+.git
+.gitignore
+.git/
+README.md
+Dokumentasi-Docker/
+*.log
+.DS_Store

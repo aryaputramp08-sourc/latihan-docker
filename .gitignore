@@ -1,0 +1,8 @@
+# File konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# File dan direktori yang tidak diperlukan
+.DS_Store
+*.log
