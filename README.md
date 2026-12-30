@@ -12,7 +12,7 @@ Proyek ini merupakan aplikasi web sederhana menggunakan PHP 8.3, PostgreSQL 16, 
 
 1. **Clone repository dan masuk ke direktori proyek.**
    ```bash
-   git clone [URL-REPOSITORY]
+   git clone [https://github.com/aryaputramp08-sourc/website-portofolio]
    cd latihan-docker
    ```
 
